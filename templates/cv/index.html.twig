@@ -1,90 +1,126 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Accueil - Mehdi MOUMITE{% endblock %}
+{% block title %}CV - Mehdi MOUMITE{% endblock %}
 
 {% block body %}
-<!-- En-tête -->
-<section class="bg-primary text-white py-5">
-    <div class="container">
-        <div class="row align-items-center">
-            <div class="col-md-8">
-                <h1 class="display-3 fw-bold">MOUMITE Mehdi</h1>
-                <p class="lead">Groupe TP B1 - Étudiant en BUT Réseaux & Télécommunications</p>
-                <p class="fs-5 mb-4">Passionné par les réseaux informatiques et la cybersécurité</p>
-                <p class="mb-4">
-                    Actuellement en première année de BUT R&T à l'IUT de Roanne. 
-                    Je cherche à développer mes compétences en administration réseau et sécurité informatique.
-                </p>
-                <div class="mt-4">
-                    <a href="{{ path('app_cv') }}" class="btn btn-warning btn-lg me-2">
-                        Mon CV
-                    </a>
-                    <a href="{{ path('app_portfolio') }}" class="btn btn-outline-light btn-lg">
-                        Mon Portfolio
-                    </a>
-                </div>
-            </div>
-            <div class="col-md-4 text-center">
-                <img src="{{ asset('images/profile.jpg') }}" alt="Mehdi MOUMITE" 
-                     class="img-fluid rounded-circle shadow-lg" style="max-width: 140px;">
-            </div>
-        </div>
-    </div>
+
+{# En-tête du CV avec le poste de mes rêves #}
+<section class="bg-primary text-white py-5 text-center">
+    <h1 class="display-5 fw-bold">Mehdi MOUMITE</h1>
+    <p class="fs-3 mb-1">Architecte Réseaux</p>
+    <p class="mb-0">Étudiant en BUT Réseaux &amp; Télécommunications - m.moumite@icloud.com - Roanne</p>
 </section>
 
-<!-- Pour en savoir plus -->
-<section class="py-5">
-    <div class="container">
-        <h2 class="text-center mb-5">Pour en savoir plus</h2>
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="card h-100 shadow-sm">
-                    <div class="card-body text-center p-4">
-                        <i class="bi bi-images text-primary" style="font-size: 3rem;"></i>
-                        <h5 class="card-title mt-3">Mes loisirs</h5>
-                        <p class="card-text">Découvrez mes passions et centres d'intérêt</p>
-                        <a href="{{ path('app_galerie') }}" class="btn btn-primary mt-2">
-                            Voir la galerie
-                        </a>
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-9">
+
+            {# Section Formations #}
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h3 class="mb-0"><i class="bi bi-mortarboard"></i> Formations</h3>
+                </div>
+                <div class="card-body">
+                    <h5>BUT Réseaux &amp; Télécommunications</h5>
+                    <p class="text-muted mb-1">2025 - En cours | IUT de Roanne</p>
+                    <p>Réseaux informatiques, télécommunications et cybersécurité.</p>
+                    <hr>
+                    <h5>Baccalauréat Général - Mention Assez Bien</h5>
+                    <p class="text-muted mb-1">2025 | Lycée Blaise Pascal, Ambert</p>
+                    <p class="mb-0">Spécialités : Numérique et Sciences Informatiques (NSI), Sciences Économiques et Sociales (SES).</p>
+                </div>
+            </div>
+
+            {# Section Expériences Professionnelles #}
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h3 class="mb-0"><i class="bi bi-briefcase"></i> Expériences Professionnelles</h3>
+                </div>
+                <div class="card-body">
+                    <h5>Équipier polyvalent - Burger King</h5>
+                    <p class="text-muted mb-1">Octobre 2026 - Aujourd'hui | Roanne</p>
+                    <p>Emploi à temps partiel en parallèle de mes études : service client, travail en équipe et rapidité.</p>
+                    <hr>
+                    <h5>Agent de fabrication polyvalent - Bluetek</h5>
+                    <p class="text-muted mb-1">Juin 2026 - Août 2026 | Ambert</p>
+                    <ul>
+                        <li>Découpe de plaques de polycarbonate sur scie</li>
+                        <li>Réglage des machines et contrôle qualité des pièces</li>
+                        <li>Respect des procédures et des consignes de sécurité</li>
+                    </ul>
+                    <hr>
+                    <h5>Agent d'entretien et de service - Village de la Tour (gîtes)</h5>
+                    <p class="text-muted mb-1">Août 2026 | La Chaise-Dieu</p>
+                    <p>Entretien des gîtes et service en salle le soir.</p>
+                    <hr>
+                    <h5>Agent de déchetterie - SIVOM</h5>
+                    <p class="text-muted mb-1">Juillet 2025 - Août 2025 | Ambert</p>
+                    <p class="mb-0">Accueil et orientation des usagers, contrôle du tri des déchets.</p>
+                </div>
+            </div>
+
+            {# Section Compétences #}
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h3 class="mb-0"><i class="bi bi-tools"></i> Compétences</h3>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>Techniques</h5>
+                            <ul>
+                                <li>Réseaux : adressage IP, VLAN, DHCP, Cisco Packet Tracer</li>
+                                <li>Systèmes : Linux (Ubuntu), Windows Server</li>
+                                <li>Virtualisation : VirtualBox, VMware vSphere</li>
+                                <li>Câblage : tests de liens cuivre (Fluke)</li>
+                                <li>Développement : HTML, CSS, PHP / Symfony, Python, Git</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Savoir-être</h5>
+                            <ul>
+                                <li>Ponctualité, rigueur et autonomie</li>
+                                <li>Sens de l'organisation</li>
+                                <li>Aisance relationnelle et sens du service</li>
+                                <li>Esprit d'équipe et adaptabilité</li>
+                            </ul>
+                            <h5>Divers</h5>
+                            <ul class="mb-0">
+                                <li>Anglais : niveau C1</li>
+                                <li>Permis B</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    {# Mon auto-évaluation avec des barres de progression Bootstrap #}
+                    <h5 class="mt-4">Mon auto-évaluation</h5>
+                    <p class="mb-1">Réseaux</p>
+                    <div class="progress mb-3">
+                        <div class="progress-bar" style="width: 60%">60%</div>
+                    </div>
+                    <p class="mb-1">Systèmes (Linux / Windows)</p>
+                    <div class="progress mb-3">
+                        <div class="progress-bar" style="width: 55%">55%</div>
+                    </div>
+                    <p class="mb-1">Développement web (Symfony)</p>
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-success" style="width: 70%">70%</div>
+                    </div>
+                    <p class="mb-1">Anglais</p>
+                    <div class="progress">
+                        <div class="progress-bar bg-success" style="width: 90%">90%</div>
                     </div>
                 </div>
             </div>
-            <div class="col-md-4">
-                <div class="card h-100 shadow-sm">
-                    <div class="card-body text-center p-4">
-                        <i class="bi bi-file-earmark-person text-success" style="font-size: 3rem;"></i>
-                        <h5 class="card-title mt-3">Mon CV</h5>
-                        <p class="card-text">Formations, expériences et compétences</p>
-                        <a href="{{ path('app_cv') }}" class="btn btn-success mt-2">
-                            Consulter mon CV
-                        </a>
-                    </div>
-                </div>
+
+            <div class="text-center">
+                <a href="{{ path('app_download_cv') }}" class="btn btn-success btn-lg">
+                    <i class="bi bi-download"></i> Télécharger mon CV (PDF ou Word)
+                </a>
             </div>
-            <div class="col-md-4">
-                <div class="card h-100 shadow-sm">
-                    <div class="card-body text-center p-4">
-                        <i class="bi bi-trophy text-warning" style="font-size: 3rem;"></i>
-                        <h5 class="card-title mt-3">Mes compétences</h5>
-                        <p class="card-text">Portfolio avec preuves et réalisations</p>
-                        <a href="{{ path('app_portfolio') }}" class="btn btn-warning mt-2">
-                            Voir le portfolio
-                        </a>
-                    </div>
-                </div>
-            </div>
+
         </div>
     </div>
-</section>
+</div>
 
-<!-- Téléchargement CV -->
-<section class="bg-light py-5">
-    <div class="container text-center">
-        <h3 class="mb-3">Vous souhaitez télécharger mon CV ?</h3>
-        <p class="mb-4">Remplissez un court formulaire et obtenez mon CV au format PDF</p>
-        <a href="{{ path('app_download_cv') }}" class="btn btn-primary btn-lg">
-            Télécharger mon CV
-        </a>
-    </div>
-</section>
 {% endblock %}
