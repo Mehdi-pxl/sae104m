@@ -8,11 +8,18 @@ Mehdi MOUMITE - BUT Réseaux & Télécommunications - IUT de Roanne
 git clone https://github.com/Mehdi-pxl/sae104m.git && cd sae104m && composer install && symfony serve
 ```
 
+Sur un PC Windows avec PowerShell, si `&&` est refusé, taper les 4 commandes une par une :
+
+```
+git clone https://github.com/Mehdi-pxl/sae104m.git
+cd sae104m
+composer install
+symfony serve
+```
+
 Puis ouvrir http://127.0.0.1:8000
 
 Sans la commande symfony : `php -S localhost:8000 -t public`
-
-`&&` veut dire : la commande suivante ne se lance que si la précédente a réussi. Si une étape plante, la suite s'arrête et l'erreur reste affichée juste au-dessus.
 
 ## Si ça bloque
 
@@ -51,13 +58,3 @@ Sans la commande symfony : `php -S localhost:8000 -t public`
 - « Dans le form type, je définis le champ entreprise, avec son label et sa contrainte NotBlank qui le rend obligatoire. »
 - « Dans le template, je l'affiche avec form_row(form.entreprise). »
 - « Il y a une double vérification : le navigateur bloque grâce à l'attribut required, et le serveur revérifie avec NotBlank. »
-
-Si ça bug : vérifier que `entreprise` est écrit pareil aux 2 endroits, puis `php bin/console cache:clear`.
-
-## Pages
-
-- `/` : accueil (en anglais)
-- `/galerie` : loisirs, container "Learn more" (en anglais)
-- `/cv` : CV
-- `/portfolio` : e-portfolio de compétences (une AC par compétence : RT1, RT2, RT3)
-- `/telecharger-cv` : formulaire pour télécharger le CV en PDF ou Word
