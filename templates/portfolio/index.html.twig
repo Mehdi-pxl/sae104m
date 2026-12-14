@@ -18,21 +18,22 @@
     <div class="container">
         <div class="alert alert-info">
             <h5><i class="bi bi-info-circle"></i> À propos de ce portfolio</h5>
-            <p class="mb-0">Ce portfolio présente mes compétences acquises durant ma formation en BUT Réseaux & Télécommunications. Pour chaque compétence, vous trouverez des preuves concrètes (SAE, TP, projets) et des analyses réflexives sur mes apprentissages.</p>
+            <p class="mb-0">Ce portfolio présente un apprentissage critique (AC) pour chacune des 3 compétences du BUT Réseaux & Télécommunications : RT1, RT2 et RT3. Pour chaque AC, vous trouverez une preuve concrète, une analyse réflexive et mon auto-évaluation (de 1 = débutant à 4 = autonome).</p>
         </div>
     </div>
 </section>
 
-<!-- Compétence 1 -->
+<!-- Compétence RT1 -->
 <section class="py-5">
     <div class="container">
-        <div class="card mb-4 shadow-sm">
+        <h2 class="mb-3">RT1 – Administrer les réseaux et l'Internet</h2>
+        <div class="card mb-5 shadow-sm">
             <div class="card-header bg-primary text-white">
                 <div class="d-flex justify-content-between align-items-center">
                     <h3 class="mb-0">
-                        <i class="bi bi-award"></i> AC11.06 Installer un poste client, expliquer la procédure mise en place
+                        <i class="bi bi-award"></i> AC11.06 – Installer un poste client, expliquer la procédure mise en place
                     </h3>
-                    <span class="badge bg-success fs-6">Acquise</span>
+                    <span class="badge bg-success fs-6">Auto-évaluation : 3/4</span>
                 </div>
             </div>
             <div class="card-body">
@@ -91,14 +92,15 @@
             </div>
         </div>
 
-        <!-- Compétence 2 - AC12.03 -->
-        <div class="card mb-4 shadow-sm">
+        <!-- Compétence RT2 - AC12.03 -->
+        <h2 class="mb-3">RT2 – Connecter les entreprises et les usagers</h2>
+        <div class="card mb-5 shadow-sm">
             <div class="card-header bg-primary text-white">
                 <div class="d-flex justify-content-between align-items-center">
                     <h3 class="mb-0">
                         <i class="bi bi-award"></i> AC12.03 – Déployer des supports de transmission
                     </h3>
-                    <span class="badge bg-success fs-6">Acquise</span>
+                    <span class="badge bg-success fs-6">Auto-évaluation : 3/4</span>
                 </div>
             </div>
             <div class="card-body">
@@ -153,6 +155,77 @@
                         <p class="mb-2"><strong>Tâche réalisée et résultats :</strong> J'ai testé l'ensemble des liaisons des tables 1 à 8. Résultat global : La majorité des câbles sont conformes et supportent le 1000 Mbps (1 Gb/s), avec des longueurs cohérentes (env. 15-17m). Validation : L'infrastructure est jugée saine pour supporter le réseau eduroam et les TP, à l'exception d'un point.</p>
                         
                         <p class="mb-0"><strong>Problèmes rencontrés :</strong> Lors de la recette, le port C3 (Table 7) a échoué au test de qualification (Aucun débit détecté). Diagnostic : En analysant le défaut, j'ai conclu que la prise avait été mal câblée (inversion de paires ou mauvais contact dans le connecteur), ne respectant probablement pas la norme T568A. Solution proposée : J'ai recommandé de refaire le câblage (sertissage du noyau RJ45) de cette prise spécifique pour rétablir la conformité.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Compétence RT3 - AC13.04 -->
+        <h2 class="mb-3">RT3 – Créer des outils et des applications informatiques pour les R&T</h2>
+        <div class="card mb-4 shadow-sm">
+            <div class="card-header bg-primary text-white">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h3 class="mb-0">
+                        <i class="bi bi-award"></i> AC13.04 – Connaître l'architecture et les technologies d'un site Web
+                    </h3>
+                    <span class="badge bg-success fs-6">Auto-évaluation : 3/4</span>
+                </div>
+            </div>
+            <div class="card-body">
+                <!-- SAÉ 1.04 -->
+                <div class="p-4 border rounded mb-4">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <h5 class="text-primary">
+                            <i class="bi bi-file-earmark-check"></i> SAÉ 1.04 - Se présenter sur Internet (et R1.09)
+                        </h5>
+                        <span class="badge bg-primary">SAÉ</span>
+                    </div>
+
+                    <div class="mb-3">
+                        <h6 class="text-secondary"><i class="bi bi-journal-text"></i> Preuve de réalisation</h6>
+                        <p><strong>Contexte :</strong> SAÉ 1.04 - création de ce site e-portfolio avec le framework Symfony.</p>
+                        <p>J'ai construit ce site moi-même : il est organisé selon l'architecture client / serveur et le modèle de Symfony (route, controller, template).</p>
+
+                        <p class="mt-3">1. Schéma de l'architecture de mon site.</p>
+                        <p>Le navigateur envoie une requête HTTP au serveur web local. Symfony trouve la route, appelle la fonction du controller, qui renvoie un template Twig transformé en page HTML.</p>
+                        <img src="{{ asset('images/ac13_1.jpg') }}" alt="Schéma de l'architecture du site" class="img-fluid rounded shadow-sm mb-3 preuve">
+
+                        <p>2. Arborescence du projet Symfony.</p>
+                        <p>Chaque dossier a un rôle : src/Controller pour le code PHP, templates pour les pages Twig, public pour les images et le CV, config pour la configuration.</p>
+                        <img src="{{ asset('images/ac13_2.jpg') }}" alt="Arborescence du projet" class="img-fluid rounded shadow-sm mb-3 preuve">
+
+                        <p>3. Extrait commenté de mon controller.</p>
+                        <p>Une fonction correspond à une page : la route est écrite au-dessus et la fonction renvoie le template avec render().</p>
+                        <img src="{{ asset('images/ac13_3.jpg') }}" alt="Extrait du controller" class="img-fluid rounded shadow-sm mb-3 preuve">
+
+                        <p>4. Vérification des routes avec la console Symfony.</p>
+                        <p>La commande php bin/console debug:router affiche les 5 routes de mon site avec leur adresse.</p>
+                        <img src="{{ asset('images/ac13_4.jpg') }}" alt="Résultat de debug:router" class="img-fluid rounded shadow-sm mb-3 preuve">
+
+                        <p>5. Résultat dans le navigateur.</p>
+                        <p>La page d'accueil générée par Symfony, mise en forme avec le thème Bootswatch Flatly.</p>
+                        <img src="{{ asset('images/ac13_5.jpg') }}" alt="Page d'accueil du site" class="img-fluid rounded shadow-sm mb-3 preuve">
+                    </div>
+
+                    <div class="mb-3">
+                        <h6 class="text-secondary"><i class="bi bi-tools"></i> Compétences mobilisées :</h6>
+                        <p class="fst-italic">Architecture client / serveur, protocole HTTP, framework PHP Symfony, Twig, HTML / CSS, Bootstrap (Bootswatch), Git / GitHub</p>
+                    </div>
+
+                    <div class="p-3 bg-light rounded">
+                        <h6 class="text-success">
+                            <i class="bi bi-lightbulb"></i> Analyse réflexive :
+                        </h6>
+                        <p class="mb-2"><strong>Contexte :</strong> Cette compétence a été travaillée pendant la SAÉ 1.04 « Se présenter sur Internet », en lien avec la ressource R1.09. L'objectif était de créer mon site e-portfolio avec Symfony : une page d'accueil, une page loisirs, un CV, un portfolio et un formulaire pour télécharger mon CV, le tout versionné sur GitHub.</p>
+
+                        <p class="mb-2"><strong>Savoirs mis en œuvre :</strong> J'ai mobilisé le fonctionnement client / serveur et le protocole HTTP (requêtes GET et POST), l'organisation d'un projet Symfony (controller, templates, dossier public), le langage Twig avec l'héritage de templates (extends et block), le HTML / CSS et le framework Bootstrap avec un thème Bootswatch.</p>
+
+                        <p class="mb-2"><strong>Savoir-faire mis en œuvre :</strong> J'ai créé les routes et le controller, écrit des templates qui héritent tous de base.html.twig, mis en place un formulaire sans base de données avec des contraintes de validation, rangé les images et le CV dans le dossier public, lancé le serveur local et versionné le projet avec Git et GitHub.</p>
+
+                        <p class="mb-2"><strong>Savoir-être (ressenti) mis en œuvre :</strong> Au début, la structure de Symfony me paraissait compliquée, avec beaucoup de dossiers. En reprenant le projet, j'ai gagné en confiance : je sais maintenant où se trouve chaque élément et à quoi il sert. J'ai fait preuve de rigueur pour garder un code simple et commenté, que je suis capable d'expliquer.</p>
+
+                        <p class="mb-2"><strong>Tâche réalisée et résultats :</strong> Le site fonctionne avec 5 pages gérées par un seul controller. Le formulaire permet de télécharger mon CV en PDF ou en Word. Le projet est sur GitHub et se lance sur n'importe quel PC avec git clone, composer install et symfony serve.</p>
+
+                        <p class="mb-0"><strong>Problèmes rencontrés :</strong> Dans ma première version, la page CV affichait le contenu de la page d'accueil et certains templates appelaient une route qui n'existait pas. J'ai corrigé en regroupant toutes les pages dans un seul controller et en supprimant les fichiers inutiles. J'ai aussi appris qu'après certaines modifications, il faut vider le cache avec php bin/console cache:clear.</p>
                     </div>
                 </div>
             </div>
